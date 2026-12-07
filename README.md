@@ -37,19 +37,6 @@ This project was developed to strengthen my Python programming skills, logical t
 * User input and output
 * Module imports
 
-📂 Project Structure
-
-Python-Hangman-Game/
-├── hangman.py
-├── hangman_words.py
-├── hangman_stages.py
-└── README.md
-
-* hangman.py: Contains the main game logic.
-* hangman_words.py: Contains the predefined word list.
-* hangman_stages.py: Contains the Hangman logo and ASCII art stages.
-* README.md: Contains project documentation.
-
 🚀 How to Run
 
 1. Download or clone this repository.
